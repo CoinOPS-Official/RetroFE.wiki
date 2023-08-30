@@ -9,7 +9,7 @@ menus:
 -   \<collection name>.sub
 
 More information about this can be found in the
-[collections](COLLECTIONS.md) section of this documentation. As can be seen
+[collections](collections) section of this documentation. As can be seen
 though: RetroFE does **not** use the meta xml files to create these
 lists!
 
@@ -33,7 +33,7 @@ manufacturer = Konami
 
 Information in these files will supersede information from the meta
 database when the overwriteXML parameter in the [global
-settings.conf](GLOBAL_SETTINGS.md) file is set.
+settings.conf](Global-Settings) file is set.
 
 ## HyperSpin xml files
 
