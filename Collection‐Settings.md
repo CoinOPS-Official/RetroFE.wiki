@@ -20,6 +20,6 @@ All the settings above can take advantage of the following variables:
 
 | Variable               | Description                                                                                                                     |
 |------------------------|---------------------------------------------------------------------------------------------------------------------------------|
-| %BASE_MEDIA_PATH%      | The root directory where all artwork resides, defined by baseMediaPath in the [global settings.conf](GLOBAL_SETTINGS.md) file |
-| %BASE_ITEM_PATH%       | The root directory where all roms resides, defined by baseMediaPath in the [global settings.conf](GLOBAL_SETTINGS.md) file    |
+| %BASE_MEDIA_PATH%      | The root directory where all artwork resides, defined by baseMediaPath in the [global settings.conf](Global-Settings) file |
+| %BASE_ITEM_PATH%       | The root directory where all roms resides, defined by baseMediaPath in the [global settings.conf](Global-Settings) file    |
 | %ITEM_COLLECTION_NAME% | The name of the current collection                                                                                              |
