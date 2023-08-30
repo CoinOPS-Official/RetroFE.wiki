@@ -197,7 +197,7 @@ collection according to the rules defined above for Games collections.
 
 RetroFE supports playlists, a sort of sub collection within a
 collection. You can step through them using the previous/next playlist
-keys defined in your [controls.conf](CONTROLS.md) file. You can use this
+keys defined in your [controls.conf](Controls) file. You can use this
 feature to e.g. show a list of all games from a certain manufacturer or
 a certain genre.
 
