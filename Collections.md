@@ -65,7 +65,7 @@ the Main folder
 | include.txt                    | If not empty, include only those files to show on the list, if empty, all files in ROM folder will be included. This file must contain one game per line (without the file extension).                                                                                                                                                                                                                                         |
 | exclude.txt                    | List of ROMs to exclude from showing up on the menu (if you want this collection to be a menu of collections). This file must contain one game per line (without the file extension).                                                                                                                                                                                                                                          |
 | exclude_all.txt                | List of ROMs to exclude from the all playlist. This file must contain one game per line (without the file extension).                                                                                                                                                                                                                                                                                                          |
-| [settings.conf](SETTINGS.md) | Set ROM file extensions, launcher (emulator to execute), override default media paths, etc                                                                                                                                                                                                                                                                                                                                     |
+| [settings.conf](Global-Settings) | Set ROM file extensions, launcher (emulator to execute), override default media paths, etc                                                                                                                                                                                                                                                                                                                                     |
 | \<collectionname>.sub          | Imports a list of games from another collection. (i.e. Your collection is named "Mario". You would have an "Nintendo Entertainment System.sub" and "Super Nintendo Entertainment System.sub". Each sub file would contain a list of all mario games for that system. The .sub file contains one game per line (without the file extension).If the file is blank, the list settings defined for the subcollection will be used. |
 | roms                           | Default location to search for ROM files (can be different if modified in the settings.conf file)                                                                                                                                                                                                                                                                                                                              |
 | playlists                      | Default location for the favorites.txt file allowing you to manage your favorites                                                                                                                                                                                                                                                                                                                                              |
@@ -138,14 +138,14 @@ for a certain system like "Nintendo Entertainment System". It uses the
 contents of the rom directory in combination with the include.txt and
 exclude.txt file in the following manner:
 
-If list.includeMissingItems in the [settings.conf](Settings) is
+If list.includeMissingItems in the [settings.conf](Collection-Settings) is
 false:
 
         - Read the contents of the roms directory.
         - Keep only the names defined in include.txt.
         - Remove the names defined in exclude.txt.
 
-If list.includeMissingItems in the [settings.conf](Settings) is
+If list.includeMissingItems in the [settings.conf](Collection-Settings) is
 true:
 
         - Use the names defined in include.txt.
