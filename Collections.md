@@ -48,7 +48,7 @@ choosing.
 This will create a "Nintendo Entertainment System Folder", create the
 rom folder, artwork folders and default configuration files. More
 details on the other steps in the [detailed setup
-section](getting_started#adding_collections)
+section](getting-started#adding_collections)
 
   
 **PS:** To enable your new collection in the interface menu, you will
@@ -138,14 +138,14 @@ for a certain system like "Nintendo Entertainment System". It uses the
 contents of the rom directory in combination with the include.txt and
 exclude.txt file in the following manner:
 
-If list.includeMissingItems in the [settings.conf](SETTINGS.md) is
+If list.includeMissingItems in the [settings.conf](Settings) is
 false:
 
         - Read the contents of the roms directory.
         - Keep only the names defined in include.txt.
         - Remove the names defined in exclude.txt.
 
-If list.includeMissingItems in the [settings.conf](SETTINGS.md) is
+If list.includeMissingItems in the [settings.conf](Settings) is
 true:
 
         - Use the names defined in include.txt.
@@ -226,5 +226,5 @@ directly from RetroFE using the addPlaylist and removePlaylist controls,
 and a separate key favPlaylist allows you to switch between the
 favorites list and the full game list. You can even use the
 autoFavorites = yes parameter setting in your [global
-settings.conf](GLOBAL_SETTINGS.md) file to automatically switch to
+settings.conf](Global-Settings) file to automatically switch to
 your favorite games when you enter a collection.
