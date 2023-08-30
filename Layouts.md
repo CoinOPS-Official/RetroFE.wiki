@@ -138,7 +138,7 @@ The \<item> tag supports the following parameters:
 For more information, see this
 [example](https://bitbucket.org/teamretro/retrofe/src/default/Package/Environment/Common/layouts/Default%2016x9/layout.xml?at=default)  
   
-=====\<video> Parameters=====
+## \<video> Parameters
 
 The \<video> tag supports the following parameter:
 
