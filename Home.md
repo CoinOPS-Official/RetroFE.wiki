@@ -8,12 +8,3 @@ common usage is for game emulation. RetroFE allows you to define
 collections, which can be displayed using a menu structure with
 additional artwork like video, box art, screenshots, etc.
 
--   [Getting Started](Getting_Started)
--   [Settings](Settings)
--   [Controls (Keyboard/Gamepad)](Controls)
--   [Collections](Collections)
--   [Collection Settings](Collection_Settings)
--   [Launchers](Launchers)
--   [General Layout Structure](Structure)
--   [Layouts](Layouts)
--   [Meta information](Meta)
