@@ -1,5 +1,3 @@
-# RetroFE Documentation Project
-
 Welcome to the RetroFE documentation project. The purpose of this
 project is to provide documentation regarding the usage of the RetroFE
 front-end, and all its features.
