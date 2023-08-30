@@ -1,6 +1,3 @@
-# Launchers
-[Back](README.md)
-
 A launcher config file describes how to launch a program (i.e. emulator,
 application, or game) when a launch able menu item is selected.
 
@@ -48,5 +45,3 @@ More elaborate example:
     # Have fceux load a save state automatically for the ROM when started
     executable = D:/Emulators/fceux/fceux.exe
     arguments  = "%ITEM_FILEPATH%" -loadstate "%ITEM_DIRECTORY%/%ITEM_NAME%.fcs"
-
-[Back](README.md)
