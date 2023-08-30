@@ -2,7 +2,7 @@ For Windows users, and some Linux users, getting started with RetroFE is
 as simple as following these steps:
 
 1.  Download RetroFE from <http://retrofe.nl/download>
-2.  Edit the [global settings.conf](global settings.conf) file.
+2.  Edit the [global settings.conf](Global-Settings) file.
 3.  Edit the [controls.conf](controls) file.
 4.  Run RetroFE to verify if the front-end loads (and exits) correctly.
 5.  Edit/add/delete [collections](collections).
@@ -17,7 +17,7 @@ as simple as following these steps:
 | log.txt                               | Log output                                                                       |
 | meta.db                               | Game (information database year, manufacturer, genre, #players, etc)             |
 | RetroFE.lnk                           | Windows link to core / retrofe.exe                                               |
-| [settings.conf](settings) | Global frontend settings (display options, layout to use, base paths, etc)       |
+| [settings.conf](global-settings) | Global frontend settings (display options, layout to use, base paths, etc)       |
 | /collections/                         | Game lists, menus, artwork and ROMs                                              |
 | /core/                                | Windows specific libraries needed for retrofe to run (also includes retrofe.exe) |
 | /launchers/                           | Configuration files for launchers (emulators)                                    |
@@ -46,7 +46,7 @@ according to plan.
 ## Configuration
 
 The first configuration step is editing the RetroFE system configuration
-file RetroFE/[settings.conf](settings). In here you
+file RetroFE/[settings.conf](global-settings). In here you
 configure the screen settings, global theme, base paths, etc.
 
 The second configuration step is editing the RetroFE controls file
