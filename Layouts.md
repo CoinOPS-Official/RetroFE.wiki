@@ -205,6 +205,7 @@ selected item, and supports the following parameters:
 | volume                                                   | Audio volume of the video: 0 = mute, 1=100% volume                                                                                                                                                                                                                                                                                                        |
 | jukebox                                                  | yes = enable jukebox mode. This will disable the attract mode for this layout, and in stead start scrolling after this video/audio is done playing. Default is no.                                                                                                                                                                                        |
 | jukeboxNumLoops                                          | Number of loops to play the jukebox element before the jukebox mode is activated. Default is 1.                                                                                                                                                                                                                                                           |
+| randomSelect                                             | (**CoinOPS**) The number of random images to look for with the pattern "Nintendo - 1.mp4" 
 
 Example:
 
@@ -225,6 +226,7 @@ selected item, and supports the following parameters:
 | fontColor                         | Default RGB color of the font (in hex, i.e. “6699AA”).                                                                                                                                                                                                                                                                                      |
 | fontSize                          | Default font size of to display if not specified by a component.                                                                                                                                                                                                                                                                            |
 | loadFontSize                      | The size (quality) of the font to load. For the best results, use the same value as fontsize.                                                                                                                                                                                                                                               |
+| randomSelect                      | (**CoinOPS**) The number of random images to look for with the pattern "Nintendo - 1.png" 
 
 Example:
 
