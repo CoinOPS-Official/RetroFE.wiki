@@ -60,6 +60,8 @@ settings.conf.
 | cycleCollection           | csv of collections with their own layouts | (**CoinOPS**) able to cycle through different collection layouts and themes using buttons
 | 
 | firstCollection           | collection name                  | (**CoinOPS**) Name of first collection to start on within cycle 
-
+| controllerComboExit       | yes, true, no, false             | (**CoinOPS**) joyButton6/7 (start/select) will quit 
+| randomLayout              | csv of layout names              | (**CoinOPS**) will randomly choose a layout to launch with
+ 
 In order to make scripted reconfiguration easier, RetroFE supports the
 filenames settings1.conf, settings2.conf, ..., settings9.conf as well.
