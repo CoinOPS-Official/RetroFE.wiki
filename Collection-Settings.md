@@ -15,6 +15,7 @@ that can be specified in your collection's settings.conf file.
 | metadata.type            | \<collection name>                                        | Specifies the meta file used in the meta.db to pull additional information like manufacturer, year, genre, etc. from                                                                                                                                                                             |
 | meda.\<filetype>         | collections/\<collection name>/medium_artwork/\<filetype> | Overwrites the path used to pull medium artwork from                                                                                                                                                                                                                                             |
 | media.system_artwork     | collections/\<collection name>/system_artwork             | Overwrites the path used to pull system artwork from                                                                                                                                                                                                                                             |
+| ignoreDefaultLayout      | false                                                     | (**CoinOPS**) Collection menu to use current "collection layout" and not load default layout.xml if the selected collection doesn't have a "collection layout"
 
 All the settings above can take advantage of the following variables:
 
