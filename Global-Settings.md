@@ -58,10 +58,10 @@ settings.conf.
 | LEDBlinkyDirectory        | LEDBlinky installation directory | Setting this directory will enable LEDBlinky support                                                                                                                                     |
 | disableVideoRestart       | yes, true, no, false             | (**CoinOPS**) Disable for all where layouts use "restart" on selected video in layouts, for performance improvement
 | cycleCollection           | csv of collections with their own layouts | (**CoinOPS**) able to cycle through different collection layouts and themes using buttons
-| 
 | firstCollection           | collection name                  | (**CoinOPS**) Name of first collection to start on within cycle 
 | controllerComboExit       | yes, true, no, false             | (**CoinOPS**) joyButton6/7 (start/select) will quit 
-| randomLayout              | csv of layout names              | (**CoinOPS**) will randomly choose a layout to launch with
+| randomLayout              | csv of layout names              | (**CoinOPS**) Will randomly choose a layout to launch with
+| kiosk                     | yes, true, no, false             | (**CoinOPS**) Start on first playlist with navigation locked, also can't edit Favorite toggles. Able to use kiosk button to toggle this setting
  
 In order to make scripted reconfiguration easier, RetroFE supports the
 filenames settings1.conf, settings2.conf, ..., settings9.conf as well.
