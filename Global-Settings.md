@@ -56,6 +56,7 @@ settings.conf.
 | prevLetterSubToCurrent    | yes, true, no, false             | When using previous letter control, it will jump to the start of the current letter in stead of the start of the previous one                                                            |
 | lastPlayedSkipCollection  | collection name                  | Do not include items from this collection in the lastplayed playlist                                                                                                                     |
 | LEDBlinkyDirectory        | LEDBlinky installation directory | Setting this directory will enable LEDBlinky support                                                                                                                                     |
+| disableVideoRestart       | yes, true, no, false             | (**CoinOPS**) Disable for all where layouts use "restart" on selected video in layouts, for performance improvement
 
 In order to make scripted reconfiguration easier, RetroFE supports the
 filenames settings1.conf, settings2.conf, ..., settings9.conf as well.
