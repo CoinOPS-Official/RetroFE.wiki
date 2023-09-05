@@ -57,6 +57,9 @@ settings.conf.
 | lastPlayedSkipCollection  | collection name                  | Do not include items from this collection in the lastplayed playlist                                                                                                                     |
 | LEDBlinkyDirectory        | LEDBlinky installation directory | Setting this directory will enable LEDBlinky support                                                                                                                                     |
 | disableVideoRestart       | yes, true, no, false             | (**CoinOPS**) Disable for all where layouts use "restart" on selected video in layouts, for performance improvement
+| cycleCollection           | csv of collections with their own layouts | (**CoinOPS**) able to cycle through different collection layouts and themes using buttons
+| 
+| firstCollection           | collection name                  | (**CoinOPS**) Name of first collection to start on within cycle 
 
 In order to make scripted reconfiguration easier, RetroFE supports the
 filenames settings1.conf, settings2.conf, ..., settings9.conf as well.
