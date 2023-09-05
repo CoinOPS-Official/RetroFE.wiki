@@ -43,6 +43,8 @@ Settings for controls:
 | jbPause           | Jukebox pause                                                                                                         |
 | jbRestart         | Jukebox restart                                                                                                       |
 | deadZone          | Defines the dead zone for analog inputs                                                                               |
+| nextCycleCollection  | (**CoinOPS**) Go to Next collection in setting's cycleCollection                                                                 |
+| prevCycleCollection  | (**CoinOPS**) Go to Prev collection in setting's cycleCollection                                                                 |
 
   
   
