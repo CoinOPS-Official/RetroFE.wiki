@@ -44,8 +44,8 @@ Settings for controls:
 | jbRestart         | Jukebox restart                                                                                                       |
 | deadZone          | Defines the dead zone for analog inputs                                                                               |
 | nextCycleCollection  | (**CoinOPS**) Go to Next collection in setting's cycleCollection                                                                 |
-| prevCycleCollection  | (**CoinOPS**) Go to Prev collection in setting's cycleCollection                                                                 |
-
+| prevCycleCollection  | (**CoinOPS**) Go to Prev collection in setting's cycleCollection          
+| kiosk             | toggle kiosk mode that prevents playlist navigation 
   
   
 ## Gamepad/Joystick codes
