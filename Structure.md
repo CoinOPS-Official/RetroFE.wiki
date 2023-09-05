@@ -10,6 +10,8 @@ folder containing at least the following two main files.
 | /layouts/\<layout name>/           | Folder to store all image files for a particular asset. i.e. \<layout name> = "Default 16x9" |
 | /layouts/\<layout name>/splash.xml | Splash screen to show at startup                                                             |
 | /layouts/\<layout name>/layout.xml | Main layout file to show when frontend is loaded                                             |
+| start.bat                          | (**CoinOPS**) runs on start and on restart (theme change) to launch other things             |
+| exit.bat                           | (**CoinOPS**) runs on exit and on restart (theme change) to cleanup the launch ofother things  |
 
 [An example of a
 layout](https://bitbucket.org/teamretro/retrofe/src/default/Package/Environment/Common/layouts/Default%2016x9)
