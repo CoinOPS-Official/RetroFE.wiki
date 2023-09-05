@@ -110,6 +110,12 @@ The \<menu> tag supports the following parameters:
 | scrollAcceleration     | The acceleration rate to scroll by when holding down the up/down/left/right scroll key                                                                                                                                                       |
 | minScrollTime          | The minimum amount of time (in seconds) it takes for an item to scroll to the next point in the menu that scrollAcceleration can reduce it to.                                                                                               |
 | menuIndex              | The index at which the menu should be inserted in the menu hierarchy. If omitted, the menu will be inserted at the next index. This also allows multiple menus to be inserted at the same index, displaying multiple menus at the same time. |
+| textFallback           | (**CoinOPS**) Set to true to have text displayed of a the item title if an image cannot be loaded. |
+
+
+<!--EndFragment-->
+</body>
+</html>
 
   
 The \<itemDefaults> tag supports the following parameters:
