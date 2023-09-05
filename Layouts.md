@@ -65,6 +65,7 @@ The \<layout> tag can use the following parameters:
 | fontColor    | Default RGB color of the font (in hex, i.e. “6699AA”).                                                                                                                                                 |
 | fontSize     | Default font size of to display if not specified by a component.                                                                                                                                       |
 | minShowTime  | Minimum amount of time (in seconds) to show the current layout (only applicable in splash.xml).                                                                                                        |
+| controls     | (**CoinOPS**) controls="vert" will load "controls - vert.conf" that overrides the controls you need for that layout
 
 Example:
 
