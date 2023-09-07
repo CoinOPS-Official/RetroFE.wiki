@@ -173,19 +173,21 @@ pulled from the collection it refers to.
 Example: You have a MAME or Arcade collection, and wish to add a "Capcom
 Play System III" sub-collection.
 
-        - Create the "collections/Capcom Play System III" directory.
-        - Add a settings.conf file; this file can be empty or just contain some system information.
-        - Add your system_artwork.
-        - Create a MAME.sub text file containing:
+1. Create the "collections/Capcom Play System III" directory.
+2. Add a settings.conf file; this file can be empty or just contain some system information.
+3. Add your system_artwork.
+4. Create a MAME.sub text file containing:
 
-      jojo
-      jojoba
-      redearth
-      sfiii
-      sfiii2
-      sfiii3
+```
+jojo
+jojoba
+redearth
+sfiii
+sfiii2
+sfiii3
+```
 
-       5. Add the "Capcom Play System III" to your Main's menu.txt like
+5. Add the "Capcom Play System III" to your Main's menu.txt like
 you would with any other collection. Enjoy your new sub collection. :)
 
   
