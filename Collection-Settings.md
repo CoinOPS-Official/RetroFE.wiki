@@ -17,7 +17,8 @@ that can be specified in your collection's settings.conf file.
 | meda.\<filetype>         | collections/\<collection name>/medium_artwork/\<filetype> | Overwrites the path used to pull medium artwork from                                                                                                                                                                                                                                             |
 | media.system_artwork     | collections/\<collection name>/system_artwork             | Overwrites the path used to pull system artwork from                                                                                                                                                                                                                                             |
 | ignoreDefaultLayout      | false                                                     | (**CoinOPS**) Collection menu to use current "collection layout" and not load default layout.xml if the selected collection doesn't have a "collection layout"
-| firstPlaylist, attractModeCyclePlaylist,cyclePlaylist,attractModeSkipPlaylist        | (**CoinOPS**) These settings used to be in global, but can be overwritten by collection settings now |
+| firstPlaylist, attractModeCyclePlaylist,cyclePlaylist,attractModeSkipPlaylist |        | (**CoinOPS**) These settings used to be in global, but can be overwritten by collection settings now 
+
 All the settings above can take advantage of the following variables:
 
 | Variable               | Description                                                                                                                     |
