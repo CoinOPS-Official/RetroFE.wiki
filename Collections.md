@@ -230,3 +230,8 @@ favorites list and the full game list. You can even use the
 autoFavorites = yes parameter setting in your [global
 settings.conf](Global-Settings) file to automatically switch to
 your favorite games when you enter a collection.
+
+(CoinOPS) 
+Other special types are based on a metadata field to sort by that field.
+Rename the playlist to the below metadata.
+sortType year, manufacturer, developer, genre, numberPlayers, numberButtons, ctrlType, joyWays, rating, score
