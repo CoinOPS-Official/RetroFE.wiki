@@ -2,6 +2,7 @@
 The settings.conf file in a collection defines the settings for that
 particular collection. See below for a list of configuration parameters
 that can be specified in your collection's settings.conf file.
+(CoinOPS) For both global settings and collection settings, you can add a number at the end (settings14.conf) and it will overide the previous settings files with the numbers below. 
 
 | Variable                 | Default value                                             | Description                                                                                                                                                                                                                                                                                      |
 |--------------------------|-----------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
