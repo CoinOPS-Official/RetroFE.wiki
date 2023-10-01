@@ -62,7 +62,8 @@ settings.conf.
 | controllerComboExit       | yes, true, no, false             | (**CoinOPS**) joyButton6/7 (start/select) will quit 
 | randomLayout              | csv of layout names              | (**CoinOPS**) Will randomly choose a layout to launch with
 | kiosk                     | yes, true, no, false             | (**CoinOPS**) Start on first playlist with navigation locked, also can't edit Favorite toggles. Able to use kiosk button to toggle this setting
-| globalFavLast             | yes, true, no, false             | (**CoinOPS**) Aaving last played and favorites to a new favorites collection so all collections will write there and you can style it differently to support all collection types
+| globalFavLast             | yes, true, no, false             | (**CoinOPS**) Saving last played and favorites to a new favorites collection so all collections will write there and you can style it differently to support all collection types
+| log                       | log=ERROR,INFO,NOTICE,WARNING,DEBUG //any combo, log=ERROR //just error, log=ALL | (**CoinOPS**) filter log messages
  
 In order to make scripted reconfiguration easier, RetroFE supports the
 filenames settings1.conf, settings2.conf, ..., settings9.conf as well.
