@@ -19,6 +19,7 @@ as simple as following these steps:
 | RetroFE.lnk                           | Windows link to core / retrofe.exe                                               |
 | [settings.conf](global-settings) | Global frontend settings (display options, layout to use, base paths, etc)       |
 | /collections/                         | Game lists, menus, artwork and ROMs                                              |
+| /collections/playCount                | (**CoinOPS**) Stores lastplayed for sort order and play count for games for meta info and sort |
 | /core/                                | Windows specific libraries needed for retrofe to run (also includes retrofe.exe) |
 | /launchers/                           | Configuration files for launchers (emulators)                                    |
 | /layouts/                             | Layouts / themes to use or display for the frontend                              |
