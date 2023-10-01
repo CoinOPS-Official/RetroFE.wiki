@@ -325,7 +325,7 @@ The other tags all support a general set of parameters:
 | containerHeight    | Height of the cropping container.                                                                                                                                           |
 | layer              | Layer on which the item should be displayed: 0 = back, 19 = front                                                                                                           |
 | monitor            | Monitor number on which the element should be displayed, starting from monitor 0.                                                                                           |
-| menuScrollReload   | Reload the art while the menu is scrolling when set to yes/true                                                                                                             |
+| menuScrollReload   | Reload the art while the menu is scrolling when set to yes/true                                                                                                             |        
 
 RetroFE supports 20 layers of images (0-19) to allow items to overlap in
 a controlled fashion.
@@ -393,6 +393,8 @@ index, with 0 being the main menu. Some examples:
 | menuIndex=">1"  | Activate the animation on menu index 2, 3, 4, ...                                                                                               |
 | menuIndex="\<2" | Activate the animation on menu index 0 and 1.                                                                                                   |
 | menuIndex="i"   | Activate the animation when the index of the menu corresponds with the current menu index. This can only be used for animations for menu items. |
+
+(CoinOPS) playlist="pl1,pl2,p3" will trigger the action only on certain playlists 
 
 RetroFE supports the following algorithms:
 
