@@ -234,4 +234,5 @@ your favorite games when you enter a collection.
 (CoinOPS) 
 Other special types are based on a metadata field to sort by that field.
 Rename the playlist to the below metadata.
-sortType year, manufacturer, developer, genre, numberPlayers, numberButtons, ctrlType, joyWays, rating, score
+sortType year, manufacturer, developer, genre, numberPlayers, numberButtons, ctrlType, joyWays, rating, score, playCount
+make sure to add the playlist to the cyclePlaylist and can add * inside the playlist file to include all games in the list.
