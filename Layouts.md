@@ -113,7 +113,7 @@ The \<menu> tag supports the following parameters:
 | menuIndex              | The index at which the menu should be inserted in the menu hierarchy. If omitted, the menu will be inserted at the next index. This also allows multiple menus to be inserted at the same index, displaying multiple menus at the same time.
 | textFallback           | (**CoinOPS**) Set to true to have text displayed of a the item title if an image cannot be loaded. 
 | additive               | (**CoinOPS**) Set to true to have images use additive blending                                    
-
+| selectedImage         | (**CoinOPS**) Set to true will find an alternate image *-selected.png when selected
   
 The \<itemDefaults> tag supports the following parameters:
 
