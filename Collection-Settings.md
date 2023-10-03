@@ -18,6 +18,7 @@ that can be specified in your collection's settings.conf file.
 | media.system_artwork     | collections/\<collection name>/system_artwork             | Overwrites the path used to pull system artwork from                                                                                                                                                                                                                                             |
 | ignoreDefaultLayout      | false                                                     | (**CoinOPS**) Collection menu to use current "collection layout" and not load default layout.xml if the selected collection doesn't have a "collection layout"
 | firstPlaylist, attractModeCyclePlaylist,cyclePlaylist,attractModeSkipPlaylist |        | (**CoinOPS**) These settings used to be in global, but can be overwritten by collection settings now 
+| layout                   | name of theme in the layouts/ from which to find layout/resources for collection | (**CoinOPS**) This "layout" that overides global setting, so different themes can be loaded under one collection menu
 
 All the settings above can take advantage of the following variables:
 
