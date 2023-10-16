@@ -46,7 +46,8 @@ Settings for controls:
 | nextCycleCollection,cycleCollection  | (**CoinOPS**) Go to Next collection in setting's cycleCollection (only works if collection has their own layout)                                                               |
 | prevCycleCollection  | (**CoinOPS**) Go to Prev collection in setting's cycleCollection          
 | kiosk             | (**CoinOPS**) Toggle kiosk mode that prevents playlist navigation 
-  
+| toggelGameInfo, toggleCollectionInfo, toggleBuildInfo | (**CoinOPS**) controls to trigger actions onGameInfoEnter/Exit etc. events. Useful for hiding/showing meta info about a game, collection, the build or what ever
+ 
   
 ## Gamepad/Joystick codes
 
