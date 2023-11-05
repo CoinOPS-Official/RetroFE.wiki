@@ -65,6 +65,6 @@ settings.conf.
 | globalFavLast             | yes, true, no, false             | (**CoinOPS**) Saving last played and favorites to a new favorites collection so all collections will write there and you can style it differently to support all collection types
 | log                       | log=ERROR,INFO,NOTICE,WARNING,DEBUG //any combo, log=ERROR //just error, log=ALL | (**CoinOPS**) filter log messages
 | infoExitOnScroll          | yes, true, no, false             | (**CoinOPS**) to call on*InfoExit to hide info boxes if open when scrolling
- 
+| animateDuringGame         | default=true yes, true, no, false             | (**CoinOPS**) stop marquee animation on game launch just incase for cpu sensitive games 
 In order to make scripted reconfiguration easier, RetroFE supports the
 filenames settings1.conf, settings2.conf, ..., settings9.conf as well.
