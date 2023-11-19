@@ -67,5 +67,5 @@ settings.conf.
 | infoExitOnScroll          | yes, true, no, false             | (**CoinOPS**) to call on*InfoExit to hide info boxes if open when scrolling
 | animateDuringGame         | default=true yes, true, no, false             | (**CoinOPS**) stop marquee animation on game launch just incase for cpu sensitive games 
 | randomStart               | yes, true, no, false             | (**CoinOPS**) Randomly select a game upon start of retrofe
-In order to make scripted reconfiguration easier, RetroFE supports the
-filenames settings1.conf, settings2.conf, ..., settings9.conf as well.
+In order to make scripted reconfiguration easier, RetroFE supports the filenames settings1.conf, settings2.conf, ..., settings9.conf as well.
+| settingsCollectionPlaylist | collection:playlist             | (**CoinOPS**) used by toggle settings control to go to collection/playlist and if not set then will default to a playlist in the current collection called 'settings'
