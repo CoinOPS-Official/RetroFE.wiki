@@ -232,6 +232,7 @@ selected item, and supports the following parameters:
 | loadFontSize                      | The size (quality) of the font to load. For the best results, use the same value as fontsize.                                                                                                                                                                                                                                               |
 | randomSelect                      | (**CoinOPS**) The number of random images to look for with the pattern "Nintendo - 1.png" 
 | additive                          | (**CoinOPS**) Set to true to have images use additive blending                                     
+| type="playcount"                                         | (**CoinOPS**) shows number of launches
 
 Example:
 
@@ -252,6 +253,7 @@ about the selected item, and supports the following parameters:
 | fontColor                        | Default RGB color of the font (in hex, i.e. “6699AA”).                                                                                                                                                                                                                     |
 | fontSize                         | Default font size of to display if not specified by a component.                                                                                                                                                                                                           |
 | loadFontSize                     | The size (quality) of the font to load. For the best results, use the same value as fontsize.                                                                                                                                                                              |
+| type="playcount"                                         | (**CoinOPS**) shows number of launches
 
 Example:
 
