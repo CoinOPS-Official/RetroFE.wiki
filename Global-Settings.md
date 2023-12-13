@@ -69,3 +69,10 @@ settings.conf.
 | randomStart               | yes, true, no, false             | (**CoinOPS**) Randomly select a game upon start of retrofe
 In order to make scripted reconfiguration easier, RetroFE supports the filenames settings1.conf, settings2.conf, ..., settings9.conf as well.
 | settingsCollectionPlaylist | collection:playlist             | (**CoinOPS**) used by toggle settings control to go to collection/playlist and if not set then will default to a playlist in the current collection called 'settings'
+| HardwareVideoAccel | yes, true, no, false              | (**CoinOPS**) default false;
+| AvdecMaxThreads | <number>            | (**CoinOPS**) default 2; 
+| MuteVideo | yes, true, no, false             | (**CoinOPS**) default false; global mute of all videos (useful for music background)
+| SDLRenderDriver | direct3d, direct3d11, direct3d12, opengl, opengles2, opengles, metal, and software | (**CoinOPS**) default direct3d; different rendering methods that might improve performance 
+| ScaleQuality | <number>            | (**CoinOPS**) default 1; Improve scale quality. Continuing with low-quality settings 1 = linear. 0 = nearest, 2 = best (linear)
+| highPriority | yes, true, no, false  | (**CoinOPS**) default false; increases windows process priority of retrofe to ABOVE_NORMAL_PRIORITY_CLASS
+| attractModeFast | yes, true, no, false              | (**CoinOPS**) default false; upon attract mode it doesn't scroll fast to next one, it nicely scrolls to next so you can see the other art
