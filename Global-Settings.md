@@ -76,3 +76,5 @@ In order to make scripted reconfiguration easier, RetroFE supports the filenames
 | ScaleQuality | <number>            | (**CoinOPS**) default 1; Improve scale quality. Continuing with low-quality settings 1 = linear. 0 = nearest, 2 = best (linear)
 | highPriority | yes, true, no, false  | (**CoinOPS**) default false; increases windows process priority of retrofe to ABOVE_NORMAL_PRIORITY_CLASS
 | attractModeFast | yes, true, no, false | (**CoinOPS**) default false; upon attract mode it doesn't scroll fast to next one, it nicely scrolls to next so you can see the other art
+| disablePauseOnScroll | yes, true, no, false | (**CoinOPS**) default false; pauses videos while scrolling for performance improvement
+| disableVideoRestart | yes, true, no, false | (**CoinOPS**) default false; setting to disable all layout setting video restart, used to restart video when selected; disabling for performance improvement
