@@ -74,7 +74,7 @@ In order to make scripted reconfiguration easier, RetroFE supports the filenames
 | AvdecMaxThreads | <number>            | (**CoinOPS**) default 2; cooresponds to this [reference](https://gstreamer.freedesktop.org/documentation/libav/avdec_h264.html?gi-language=c#avdec_h264:max-threads) only for software decode
 | MuteVideo | yes, true, no, false             | (**CoinOPS**) default false; global mute of all videos (useful for music background)
 | SDLRenderDriver | direct3d, direct3d11, direct3d12, opengl, opengles2, opengles, metal, and software | (**CoinOPS**) default direct3d; different rendering methods that might improve performance 
-| ScaleQuality | <number>            | (**CoinOPS**) default 1; Improve scale quality. Continuing with low-quality settings 1 = linear. 0 = nearest, 2 = best (linear)
+| ScaleQuality | <number>            | (**CoinOPS**) default 1; Improve scale quality. Continuing with low-quality settings 1 = linear. 0 = nearest, 2 = best (linear) [reference] (https://wiki.libsdl.org/SDL2/SDL_HINT_RENDER_SCALE_QUALITY)
 | highPriority | yes, true, no, false  | (**CoinOPS**) default false; increases windows process priority of retrofe to ABOVE_NORMAL_PRIORITY_CLASS
 | attractModeFast | yes, true, no, false | (**CoinOPS**) default false; upon attract mode it doesn't scroll fast to next one, it nicely scrolls to next so you can see the other art
 | disablePauseOnScroll | yes, true, no, false | (**CoinOPS**) default false; pauses videos while scrolling for performance improvement
