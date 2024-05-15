@@ -64,7 +64,7 @@ settings.conf.
 | randomLayout              | csv of layout names              | (**CoinOPS**) Will randomly choose a layout to launch with
 | kiosk                     | yes, true, no, false             | (**CoinOPS**) Start on first playlist with navigation locked, also can't edit Favorite toggles. Able to use kiosk button to toggle this setting
 | globalFavLast             | yes, true, no, false             | (**CoinOPS**) Saving last played and favorites to a new favorites collection so all collections will write there and you can style it differently to support all collection types
-| log                       | log=ERROR,INFO,NOTICE,WARNING,DEBUG //any combo, log=ERROR //just error, log=ALL | (**CoinOPS**) filter log messages
+| log                       | log=ERROR,INFO,NOTICE,WARNING,DEBUG //any combo, log=ERROR //just error, log=ALL //subtractive log=ALL,-INFO | (**CoinOPS**) filter log messages
 | infoExitOnScroll          | yes, true, no, false             | (**CoinOPS**) to call on*InfoExit to hide info boxes if open when scrolling
 | animateDuringGame         | default=true yes, true, no, false             | (**CoinOPS**) stop marquee animation on game launch just incase for cpu sensitive games 
 | randomStart               | yes, true, no, false             | (**CoinOPS**) Randomly select a game upon start of retrofe
