@@ -382,7 +382,7 @@ RetroFE supports the following action types:
 | onAttractEnter   | Action happens on entering attract mode.                                                                       |
 | onAttract        | Action happens continuously while in attract mode.                                                             |
 | onAttractExit    | Action happens on exiting attract mode.                                                                        |
-| onGameInfoEnter/Exit, onCollectionEnter/Exit, onBuildEnter/Exit | (**CoinOPS**) triggered by controls with similar names.
+| onGameInfoEnter/Exit, onCollectionInfoEnter/Exit, onBuildInfoEnter/Exit | (**CoinOPS**) triggered by controls with similar names.
 
 The action type can be combined with a menuIndex attribute. This will
 force RetroFE to only activate the animation for the specified menu
