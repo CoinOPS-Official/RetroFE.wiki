@@ -1,7 +1,10 @@
+# General Layout Information
+[Back](README.md)
 
 Layouts define the look and feel for your frontend. Each layout is a
 folder containing at least the following two main files.
 
+  
 ## Directory Structure
 
 | Path                               | Description                                                                                  |
@@ -65,7 +68,6 @@ The \<layout> tag can use the following parameters:
 | fontColor    | Default RGB color of the font (in hex, i.e. “6699AA”).                                                                                                                                                 |
 | fontSize     | Default font size of to display if not specified by a component.                                                                                                                                       |
 | minShowTime  | Minimum amount of time (in seconds) to show the current layout (only applicable in splash.xml).                                                                                                        |
-| controls     | (**CoinOPS**) controls="vert" will load "controls - vert.conf" that overrides the controls you need for that layout
 
 Example:
 
@@ -109,11 +111,9 @@ The \<menu> tag supports the following parameters:
 | orientation            | Set to "horizontal" to use the Left/Right controls to scroll. set to "vertical" to use Up/Down.                                                                                                                                              |
 | scrollTime             | The amount of time (in seconds) it takes for an item to scroll to the next point on the menu (i.e 0.750 = 750 milliseconds)                                                                                                                  |
 | scrollAcceleration     | The acceleration rate to scroll by when holding down the up/down/left/right scroll key                                                                                                                                                       |
-| minScrollTime          | The minimum amount of time (in seconds) it takes for an item to scroll to the next point in the menu that scrollAcceleration can reduce it to.                                                                                               
-| menuIndex              | The index at which the menu should be inserted in the menu hierarchy. If omitted, the menu will be inserted at the next index. This also allows multiple menus to be inserted at the same index, displaying multiple menus at the same time.
-| textFallback           | (**CoinOPS**) Set to true to have text displayed of a the item title if an image cannot be loaded. 
-| additive               | (**CoinOPS**) Set to true to have images use additive blending                                    
-| selectedImage         | (**CoinOPS**) Set to true will find an alternate image *-selected.png when selected
+| minScrollTime          | The minimum amount of time (in seconds) it takes for an item to scroll to the next point in the menu that scrollAcceleration can reduce it to.                                                                                               |
+| menuIndex              | The index at which the menu should be inserted in the menu hierarchy. If omitted, the menu will be inserted at the next index. This also allows multiple menus to be inserted at the same index, displaying multiple menus at the same time. |
+
   
 The \<itemDefaults> tag supports the following parameters:
 
@@ -141,7 +141,7 @@ The \<item> tag supports the following parameters:
 For more information, see this
 [example](https://bitbucket.org/teamretro/retrofe/src/default/Package/Environment/Common/layouts/Default%2016x9/layout.xml?at=default)  
   
-## \<video> Parameters
+=====\<video> Parameters=====
 
 The \<video> tag supports the following parameter:
 
@@ -163,7 +163,6 @@ The \<image> tag supports the following parameter:
 | \<image> tag parameters |                                                                                             |
 |-------------------------|---------------------------------------------------------------------------------------------|
 | src                     | The location of the image to display (relative to the location of the active layout folder) |
-| additive               | (**CoinOPS**) Set to true to have images use additive blending                                     |
 
 Example:
 
@@ -209,7 +208,6 @@ selected item, and supports the following parameters:
 | volume                                                   | Audio volume of the video: 0 = mute, 1=100% volume                                                                                                                                                                                                                                                                                                        |
 | jukebox                                                  | yes = enable jukebox mode. This will disable the attract mode for this layout, and in stead start scrolling after this video/audio is done playing. Default is no.                                                                                                                                                                                        |
 | jukeboxNumLoops                                          | Number of loops to play the jukebox element before the jukebox mode is activated. Default is 1.                                                                                                                                                                                                                                                           |
-| randomSelect                                             | (**CoinOPS**) The number of random images to look for with the pattern "Nintendo - 1.mp4" 
 
 Example:
 
@@ -230,9 +228,6 @@ selected item, and supports the following parameters:
 | fontColor                         | Default RGB color of the font (in hex, i.e. “6699AA”).                                                                                                                                                                                                                                                                                      |
 | fontSize                          | Default font size of to display if not specified by a component.                                                                                                                                                                                                                                                                            |
 | loadFontSize                      | The size (quality) of the font to load. For the best results, use the same value as fontsize.                                                                                                                                                                                                                                               |
-| randomSelect                      | (**CoinOPS**) The number of random images to look for with the pattern "Nintendo - 1.png" 
-| additive                          | (**CoinOPS**) Set to true to have images use additive blending                                     
-| type="playcount"                                         | (**CoinOPS**) shows number of launches
 
 Example:
 
@@ -253,7 +248,6 @@ about the selected item, and supports the following parameters:
 | fontColor                        | Default RGB color of the font (in hex, i.e. “6699AA”).                                                                                                                                                                                                                     |
 | fontSize                         | Default font size of to display if not specified by a component.                                                                                                                                                                                                           |
 | loadFontSize                     | The size (quality) of the font to load. For the best results, use the same value as fontsize.                                                                                                                                                                              |
-| type="playcount"                                         | (**CoinOPS**) shows number of launches
 
 Example:
 
@@ -327,7 +321,7 @@ The other tags all support a general set of parameters:
 | containerHeight    | Height of the cropping container.                                                                                                                                           |
 | layer              | Layer on which the item should be displayed: 0 = back, 19 = front                                                                                                           |
 | monitor            | Monitor number on which the element should be displayed, starting from monitor 0.                                                                                           |
-| menuScrollReload   | Reload the art while the menu is scrolling when set to yes/true                                                                                                             |        
+| menuScrollReload   | Reload the art while the menu is scrolling when set to yes/true                                                                                                             |
 
 RetroFE supports 20 layers of images (0-19) to allow items to overlap in
 a controlled fashion.
@@ -382,7 +376,6 @@ RetroFE supports the following action types:
 | onAttractEnter   | Action happens on entering attract mode.                                                                       |
 | onAttract        | Action happens continuously while in attract mode.                                                             |
 | onAttractExit    | Action happens on exiting attract mode.                                                                        |
-| onGameInfoEnter/Exit, onCollectionInfoEnter/Exit, onBuildInfoEnter/Exit | (**CoinOPS**) triggered by controls with similar names.
 
 The action type can be combined with a menuIndex attribute. This will
 force RetroFE to only activate the animation for the specified menu
@@ -396,8 +389,6 @@ index, with 0 being the main menu. Some examples:
 | menuIndex=">1"  | Activate the animation on menu index 2, 3, 4, ...                                                                                               |
 | menuIndex="\<2" | Activate the animation on menu index 0 and 1.                                                                                                   |
 | menuIndex="i"   | Activate the animation when the index of the menu corresponds with the current menu index. This can only be used for animations for menu items. |
-
-(CoinOPS) playlist="pl1,pl2,p3" will trigger the action only on certain playlists 
 
 RetroFE supports the following algorithms:
 
@@ -515,3 +506,5 @@ selected, and are displaying a reloadableImage of type "manufacturer":
       Mode commonlayout:
           layouts/<layout name>/collections/_common/medium_artwork/manufacturer/Capcom.png
           layouts/<layout name>/collections/_common/medium_artwork/manufacturer/default.png
+
+[Back](README.md)

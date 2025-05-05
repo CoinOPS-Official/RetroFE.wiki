@@ -1,4 +1,7 @@
+# About collections
+[Back](README.md)
 
+  
 A collection defines a set of games or menu level that generally have a
 common purpose, e.g. "Nintendo Entertainment System" or "Consoles".
 RetroFE generally supports 3 types of collections:
@@ -48,7 +51,7 @@ choosing.
 This will create a "Nintendo Entertainment System Folder", create the
 rom folder, artwork folders and default configuration files. More
 details on the other steps in the [detailed setup
-section](getting-started#adding_collections)
+section](getting_started#adding_collections)
 
   
 **PS:** To enable your new collection in the interface menu, you will
@@ -65,7 +68,7 @@ the Main folder
 | include.txt                    | If not empty, include only those files to show on the list, if empty, all files in ROM folder will be included. This file must contain one game per line (without the file extension).                                                                                                                                                                                                                                         |
 | exclude.txt                    | List of ROMs to exclude from showing up on the menu (if you want this collection to be a menu of collections). This file must contain one game per line (without the file extension).                                                                                                                                                                                                                                          |
 | exclude_all.txt                | List of ROMs to exclude from the all playlist. This file must contain one game per line (without the file extension).                                                                                                                                                                                                                                                                                                          |
-| [settings.conf](Global-Settings) | Set ROM file extensions, launcher (emulator to execute), override default media paths, etc                                                                                                                                                                                                                                                                                                                                     |
+| [settings.conf](SETTINGS.md) | Set ROM file extensions, launcher (emulator to execute), override default media paths, etc                                                                                                                                                                                                                                                                                                                                     |
 | \<collectionname>.sub          | Imports a list of games from another collection. (i.e. Your collection is named "Mario". You would have an "Nintendo Entertainment System.sub" and "Super Nintendo Entertainment System.sub". Each sub file would contain a list of all mario games for that system. The .sub file contains one game per line (without the file extension).If the file is blank, the list settings defined for the subcollection will be used. |
 | roms                           | Default location to search for ROM files (can be different if modified in the settings.conf file)                                                                                                                                                                                                                                                                                                                              |
 | playlists                      | Default location for the favorites.txt file allowing you to manage your favorites                                                                                                                                                                                                                                                                                                                                              |
@@ -138,14 +141,14 @@ for a certain system like "Nintendo Entertainment System". It uses the
 contents of the rom directory in combination with the include.txt and
 exclude.txt file in the following manner:
 
-If list.includeMissingItems in the [settings.conf](Collection-Settings) is
+If list.includeMissingItems in the [settings.conf](SETTINGS.md) is
 false:
 
         - Read the contents of the roms directory.
         - Keep only the names defined in include.txt.
         - Remove the names defined in exclude.txt.
 
-If list.includeMissingItems in the [settings.conf](Collection-Settings) is
+If list.includeMissingItems in the [settings.conf](SETTINGS.md) is
 true:
 
         - Use the names defined in include.txt.
@@ -173,21 +176,19 @@ pulled from the collection it refers to.
 Example: You have a MAME or Arcade collection, and wish to add a "Capcom
 Play System III" sub-collection.
 
-1. Create the "collections/Capcom Play System III" directory.
-2. Add a settings.conf file; this file can be empty or just contain some system information.
-3. Add your system_artwork.
-4. Create a MAME.sub text file containing:
+        - Create the "collections/Capcom Play System III" directory.
+        - Add a settings.conf file; this file can be empty or just contain some system information.
+        - Add your system_artwork.
+        - Create a MAME.sub text file containing:
 
-```
-jojo
-jojoba
-redearth
-sfiii
-sfiii2
-sfiii3
-```
+      jojo
+      jojoba
+      redearth
+      sfiii
+      sfiii2
+      sfiii3
 
-5. Add the "Capcom Play System III" to your Main's menu.txt like
+       5. Add the "Capcom Play System III" to your Main's menu.txt like
 you would with any other collection. Enjoy your new sub collection. :)
 
   
@@ -199,7 +200,7 @@ collection according to the rules defined above for Games collections.
 
 RetroFE supports playlists, a sort of sub collection within a
 collection. You can step through them using the previous/next playlist
-keys defined in your [controls.conf](Controls) file. You can use this
+keys defined in your [controls.conf](CONTROLS.md) file. You can use this
 feature to e.g. show a list of all games from a certain manufacturer or
 a certain genre.
 
@@ -228,11 +229,7 @@ directly from RetroFE using the addPlaylist and removePlaylist controls,
 and a separate key favPlaylist allows you to switch between the
 favorites list and the full game list. You can even use the
 autoFavorites = yes parameter setting in your [global
-settings.conf](Global-Settings) file to automatically switch to
+settings.conf](GLOBAL_SETTINGS.md) file to automatically switch to
 your favorite games when you enter a collection.
 
-(CoinOPS) 
-Other special types are based on a metadata field to sort by that field.
-Rename the playlist to the below metadata.
-sortType year, manufacturer, developer, genre, numberPlayers, numberButtons, ctrlType, joyWays, rating, score, playCount
-make sure to add the playlist to the cyclePlaylist and can add * inside the playlist file to include all games in the list.
+[Back](README.md)

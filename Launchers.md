@@ -1,5 +1,9 @@
+# Launchers
+[Back](README.md)
+
+
 A launcher config file describes how to launch a program (i.e. emulator,
-application, or game) when a launch able menu item is selected.
+application, or game) when a launchable menu item is selected.
 
 See below for a list of supported configuration properties. Launcher
 options
@@ -39,9 +43,13 @@ Launcher variables
 | %ITEM_COLLECTION_NAME% | Name of collection for item | Nintendo Entertainment System         |
 | %RETROFE_PATH%         | Folder location of Frontend | D:/Frontends/RetroFE                  |
 | %RETROFE_EXEC_PATH%    | Location of RetroFE         | D:/Frontends/RetroFE/RetroFE.exe      |
+| %COLLECTION_PATH%      | Full path to collection     | D:/Frontends/collections/Genesis      |
+| %CMD% (Windows only)   | Path to system cmd.exe      | C:/Windows/system32/cmd.exe           |
 
 More elaborate example:
 
     # Have fceux load a save state automatically for the ROM when started
     executable = D:/Emulators/fceux/fceux.exe
     arguments  = "%ITEM_FILEPATH%" -loadstate "%ITEM_DIRECTORY%/%ITEM_NAME%.fcs"
+
+[Back](README.md)
